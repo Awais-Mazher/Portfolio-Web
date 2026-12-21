@@ -93,11 +93,13 @@ const Projects = () => {
                       ))
                     }
                   </ul>
-
-                  <a href={project.link} target="_blank" rel="noopener noreferrer" className="project-card-link">
-                    See Project
-                    <span aria-hidden="true">→</span>
-                  </a>
+                  {
+                    project.link ? <a href={project.link} target="_blank" rel="noopener noreferrer" className="project-card-link">
+                                    See Project
+                                    <span aria-hidden="true">→</span>
+                                  </a>
+                    : <></>
+                  }
                 </div>
               </article>
             </div>
