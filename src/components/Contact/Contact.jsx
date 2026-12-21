@@ -45,9 +45,9 @@ const Contact = () => {
                 <FaPhoneAlt className='contact-icon' />
                 <h3>+92 3284525641</h3>
             </a>
-            <a href='https://maps.app.goo.gl/jCbgGwopEtxweGSo9' target='_blank' className="contact-item">
+            <a href='https://maps.app.goo.gl/S7ga2QCvL1hJMa5k7' target='_blank' className="contact-item">
                 <FaLocationDot className='contact-icon' />
-                <h3>Mian Channu, Pakistan</h3>
+                <h3>Lahore, Pakistan</h3>
             </a>
             <a href='mailto:awaissheikh4512@gmail.com' className="contact-item">
                 <MdEmail className='contact-icon' />

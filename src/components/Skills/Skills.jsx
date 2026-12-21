@@ -9,8 +9,7 @@ import reactIcon from "../../assets/react.png";
 import expressIcon from "../../assets/express.png";
 import nodeIcon from "../../assets/node.png";
 import mongodbIcon from "../../assets/mongodb.png";
-import wordpressIcon from "../../assets/wordpress.png";
-import elementorIcon from "../../assets/elementor.png";
+import hubspotIcon from "../../assets/hubspot.png";
 
 const skills = [
   {
@@ -70,19 +69,12 @@ const skills = [
       "My preferred database for projects that need flexible, document-based data. I'm comfortable designing schemas with Mongoose.",
   },
   {
-    name: "Wordpress",
-    icon: wordpressIcon,
-    color: "#007399",
+    name: "Hubspot",
+    icon: hubspotIcon,
+    color: "#FF7A59",
     description:
-      "I have 1 year of experience in building websites as a freelance Wordpress Website Developer.",
-    },
-  {
-    name: "Elementor",
-    icon: elementorIcon,
-    color: "#910039",
-    description:
-      "Elementor is the default page builder i use while building websites in Wordpress. I have expertise in using its pro version as well as its related add-ons.",
-  },
+      "Currently working with Hubspot at Burnt Brains building client websites using Hubspot CMS.",
+    }
 ];
 
 const AUTOPLAY_MS = 3000;

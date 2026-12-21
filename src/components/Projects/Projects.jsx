@@ -4,8 +4,6 @@ import "./Projects.css";
 import project1 from "../../assets/Project-1.jpg";
 import project2 from "../../assets/Project-2.jpg";
 import project3 from "../../assets/Project-3.jpg";
-import project4 from "../../assets/Project-4.jpg";
-import project5 from "../../assets/Project-5.jpg";
 
 const projects = [
   {
@@ -20,44 +18,22 @@ const projects = [
   },
   {
     index: "02",
-    category: "Full-stack project",
-    title: "Background Removal Site",
+    category: "Full Stack Application",
+    title: "Osprey Webshop",
     description:
-      "An AI-powered web application that removes image backgrounds instantly using external API, allowing users to create professional-quality transparent images with just a few clicks through a fast and intuitive interface.",
-    tags: ["React", "Clipdrop", "Clerk"],
-    image: project2,
-    link: "https://ai-background-removal-web-app.vercel.app",
+      "A full-stack webshop for a metal powder selling company named Osprey. I am currently building this webshop under a team in Burnt Brains.",
+    tags: ["React", "Node", "Hubspot"],
+    image: project2
   },
   {
     index: "03",
-    category: "Client Website",
-    title: "EcomsGrowths",
+    category: "Marketing Website",
+    title: "Recion's Website",
     description:
-      "A modern, high-converting WordPress website built for an Amazon agency, featuring custom landing pages, responsive design, interactive animations, and optimized user experience to showcase the agency's services and expertise.",
-    tags: ["Wordpress", "Elementor", "Metform"],
-    image: project4,
-    link: "https://ecomsgrowths.com",
+      "A modern, responsive website for a piping company named Recion. Currently working as the primary developer in the creation of this website at Burnt Brains.",
+    tags: ["Hubspot", "HubL"],
+    image: project3
   },
-  {
-    index: "04",
-    category: "Full-stack project",
-    title: "LMS Website",
-    description:
-      "A full-stack Learning Management System that enables instructors to create and manage courses while allowing students to enroll, track progress, and access learning materials through an intuitive dashboard.",
-    tags: ["Express", "Stripe", "MongoDB"],
-    image: project3,
-    link: "https://lms-frontend-jade-two.vercel.app",
-  },
-  {
-    index: "05",
-    category: "Client Website",
-    title: "Bitto",
-    description:
-      "Bitto is a custom eCommerce website developed for a grocery store, designed with simplicity and ease of use in mind. Its clean interface allows customers to browse and purchase products effortlessly.",
-    tags: ["Wordpress", "Elementor", "WooCommerce"],
-    image: project5,
-    link: "https://bitto.ca",
-  }
 ];
 
 const Projects = () => {

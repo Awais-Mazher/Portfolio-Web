@@ -5,9 +5,9 @@ import "./Hero.css";
 import HeroImg from "../../assets/Hero.png";
 
 const roles = [
-  "Website Developer",
+  "Software Engineer",
   "MERN Stack Developer",
-  "WordPress Developer",
+  "Full-Stack Developer",
 ];
 
 function Typewriter() {
